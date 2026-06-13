@@ -1,0 +1,82 @@
+[
+  {
+    "id": "DD20260613001",
+    "createdAt": "2026-06-13",
+    "customerPhone": "138 6218 9021",
+    "customerName": "陈雨桐",
+    "productId": "SP20260613001",
+    "productCode": "PROD-001",
+    "productName": "AI 智能客服系统（标准版）",
+    "amount": 29999
+  },
+  {
+    "id": "DD20260613002",
+    "createdAt": "2026-06-13",
+    "customerPhone": "186 0335 7742",
+    "customerName": "周明轩",
+    "productId": "SP20260613002",
+    "productCode": "PROD-002",
+    "productName": "CRM 企业版许可证",
+    "amount": 58800
+  },
+  {
+    "id": "DD20260612001",
+    "createdAt": "2026-06-12",
+    "customerPhone": "159 2276 4308",
+    "customerName": "李婧琪",
+    "productId": "SP20260612001",
+    "productCode": "PROD-003",
+    "productName": "数据可视化仪表盘 Pro",
+    "amount": 15999
+  },
+  {
+    "id": "DD20260612002",
+    "createdAt": "2026-06-12",
+    "customerPhone": "185 7120 5406",
+    "customerName": "许景辰",
+    "productId": "SP20260612002",
+    "productCode": "PROD-004",
+    "productName": "自动化营销引擎",
+    "amount": 42000
+  },
+  {
+    "id": "DD20260611001",
+    "createdAt": "2026-06-11",
+    "customerPhone": "136 9031 2754",
+    "customerName": "沈嘉言",
+    "productId": "SP20260611001",
+    "productCode": "PROD-005",
+    "productName": "智能工单分配系统",
+    "amount": 23800
+  },
+  {
+    "id": "DD20260610001",
+    "createdAt": "2026-06-10",
+    "customerPhone": "139 4806 1183",
+    "customerName": "顾清禾",
+    "productId": "SP20260611002",
+    "productCode": "PROD-006",
+    "productName": "客户画像分析模块",
+    "amount": 12800
+  },
+  {
+    "id": "DD20260609001",
+    "createdAt": "2026-06-09",
+    "customerPhone": "177 4521 6890",
+    "customerName": "韩子墨",
+    "productId": "SP20260610001",
+    "productCode": "PROD-007",
+    "productName": "移动销售助手 App",
+    "amount": 8800
+  },
+  {
+    "id": "DD20260608001",
+    "createdAt": "2026-06-08",
+    "customerPhone": "188 6419 0377",
+    "customerName": "唐若溪",
+    "productId": "SP20260610002",
+    "productCode": "PROD-008",
+    "productName": "企业微信集成网关",
+    "amount": 19800
+  }
+]

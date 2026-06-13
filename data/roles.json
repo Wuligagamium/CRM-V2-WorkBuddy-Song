@@ -1,0 +1,39 @@
+[
+  {
+    "id": "ROLE001",
+    "createdAt": "2026-06-01",
+    "name": "管理员",
+    "permissions": [
+      {
+        "page": "数据仪表盘",
+        "functions": ["查看", "修改", "增加", "删除"],
+        "dataScope": "全部"
+      },
+      {
+        "page": "线索管理",
+        "functions": ["查看", "修改", "增加", "删除"],
+        "dataScope": "全部"
+      },
+      {
+        "page": "商品管理",
+        "functions": ["查看", "修改", "增加", "删除"],
+        "dataScope": "全部"
+      },
+      {
+        "page": "订单管理",
+        "functions": ["查看", "修改", "增加", "删除"],
+        "dataScope": "全部"
+      },
+      {
+        "page": "角色管理",
+        "functions": ["查看", "修改", "增加", "删除"],
+        "dataScope": "全部"
+      },
+      {
+        "page": "账号管理",
+        "functions": ["查看", "修改", "增加", "删除"],
+        "dataScope": "全部"
+      }
+    ]
+  }
+]

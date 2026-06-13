@@ -1,0 +1,11 @@
+[
+  {
+    "id": "ACC001",
+    "createdAt": "2026-06-01",
+    "phone": "13912345678",
+    "name": "管理员",
+    "roleId": "ROLE001",
+    "roleName": "管理员",
+    "password": "123123"
+  }
+]
